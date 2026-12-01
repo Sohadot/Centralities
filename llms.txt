@@ -1,0 +1,14 @@
+# Centralities.com
+
+> Importance is never one number. The measures of what matters in connected systems.
+
+An independent digital asset developed by Sohadot. CE-001 is a reproducible synthetic demonstration, not an operating analytics service or benchmark. Applications are potential uses, not offered products.
+
+## Core
+- [Home and interactive experiment](https://centralities.com/): four centralities, agentic AI, graph intelligence and computing resilience.
+- [Methodology](https://centralities.com/ce-001/methodology.html): definitions, limitations, reproducibility and references.
+- [Graph data](https://centralities.com/ce-001/graph.json): 13 nodes, 21 edges.
+- [Computed scores](https://centralities.com/ce-001/scores.csv): all four measures.
+
+## Acquisition
+- [Confidential acquisition information](https://centralities.com/#acquisition)
